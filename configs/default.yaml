@@ -1,0 +1,20 @@
+# config por defecto. copiad esto para hacer otras
+# lo que no pongáis sale de config.py
+
+ruta_libro: libros/libro.txt
+carpeta_modelos: modelos
+
+# modelo
+block_size: 128
+n_embd: 192 # entre n_head, y mejor que n_embd/n_head sea múltiplo de 8 (va más rápido en la gpu)
+n_head: 6
+n_layer: 6
+dropout: 0.2
+
+# entrenamiento
+batch_size: 64
+learning_rate: 3.0e-4
+max_iters: 5000
+eval_interval: 500
+eval_iters: 20
+semilla: 42
